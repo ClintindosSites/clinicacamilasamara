@@ -46,10 +46,18 @@ export async function generateMetadata({
       type: "website",
       locale: "pt_BR",
       siteName: "Clínica Camila Samara",
+
       title,
       description,
       url,
-      images: [{ url: tratamento.imagem, alt: tratamento.imagemAlt }],
+      images: [
+        {
+          url: tratamento.imageOg,
+          width: 1200,
+          height: 630,
+          alt: `${tratamento.nome} na Clínica Camila Samara`,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",

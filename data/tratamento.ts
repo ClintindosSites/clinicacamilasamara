@@ -15,6 +15,7 @@ export const tratamentos = [
       "Maca aquecida",
       "Óleos essenciais durante o atendimento",
     ],
+    imageOg: "/og/og-manual.webp",
   },
   {
     slug: "drenagem-linfatica-360",
@@ -25,6 +26,7 @@ export const tratamentos = [
     preco: "R$ 234,00",
     imagem: "/images/drenagem-360.webp",
     imagemAlt: "Cliente deitada na maca com manta lilás durante a sessão",
+    imageOg: "/og/og-360.webp",
     comoFunciona:
       "A sessão 360° reúne a técnica manual e etapas complementares de cuidado corporal. Em uma hora e meia de atendimento, o protocolo inclui manta térmica, chá e aplicação de cosméticos corporais.",
     inclui: [

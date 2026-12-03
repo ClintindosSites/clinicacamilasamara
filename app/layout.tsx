@@ -37,6 +37,14 @@ export const metadata: Metadata = {
     siteName,
     title,
     description,
+    images: [
+      {
+        url: "/og/og-home.webp",
+        width: 1200,
+        height: 630,
+        alt: "Clínica Camila Samara, estética e bem-estar em Santo Antônio, Belo Horizonte",
+      },
+    ],
   },
 
   twitter: {
