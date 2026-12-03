@@ -1,6 +1,6 @@
 import { avaliacoes } from "@/data/avaliacoes";
 
-const fonteAvaliacoes = "https://camilasamara.setmore.com/reviews";
+const fonteAvaliacoes = "https://share.google/f1ZCNWvbJwAQdUgki";
 
 export default function Avaliacoes() {
   if (avaliacoes.length === 0) return null;
