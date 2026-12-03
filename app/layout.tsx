@@ -13,7 +13,7 @@ const poppins = Poppins({
 });
 
 const siteName = "Clínica Camila Samara";
-const siteUrl = "https://camilasamara.tk";
+const siteUrl = "https://clinicacamilasamara.vercel.app";
 
 const title = "Clínica de Estética em Santo Antônio, BH | Camila Samara";
 
