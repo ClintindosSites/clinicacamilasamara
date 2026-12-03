@@ -8,6 +8,8 @@ import AvaliacaoTratamento from "@/components/servicos/AvaliacaoTratamento";
 import FAQTratamento from "@/components/servicos/FAQTratamento";
 import AgendamentoTratamento from "@/components/servicos/AgendamentoTratamento";
 import Image from "next/image";
+import VideoClinica from "@/components/VideoClinica";
+import GaleriaTratamento from "@/components/servicos/GaleriaTratamento";
 
 type ProdutoPageProps = {
   params: Promise<{ slug: string }>;
@@ -85,6 +87,34 @@ export default async function ProdutoPage({ params }: ProdutoPageProps) {
 
       <div className="mx-auto max-w-7xl px-5 py-12 sm:px-8 lg:py-16">
         <ComoFuncionaTratamento tratamento={tratamento} />
+        <section
+          aria-labelledby="video-tratamentos-title"
+          className="mt-10 grid items-center gap-8 rounded-3xl border border-areia bg-marfim p-5 sm:p-8 md:grid-cols-[1fr_0.9fr] lg:mt-14 lg:gap-12 lg:p-12"
+        >
+          <div>
+            <h2
+              id="video-tratamentos-title"
+              className="font-titulo text-3xl leading-tight font-bold tracking-tight text-cafe sm:text-4xl"
+            >
+              Veja como são os atendimentos
+            </h2>
+
+            <p className="mt-4 max-w-md leading-relaxed text-cafe-suave">
+              Neste vídeo, a Camila Samara mostra a Drenagem Linfática Manual e
+              a Drenagem Linfática 360°. Veja o toque manual e como a manta
+              térmica aparece no atendimento da 360°.
+            </p>
+          </div>
+
+          <VideoClinica
+            src="/videos/drenagem.mp4"
+            titulo="Drenagem Linfática Manual e 360° na Clínica Camila Samara"
+            largura={464}
+            altura={832}
+          />
+
+          <GaleriaTratamento slug={tratamento.slug} />
+        </section>
         <AvaliacaoTratamento slug={tratamento.slug} />
         <FAQTratamento tratamento={tratamento} />
 
