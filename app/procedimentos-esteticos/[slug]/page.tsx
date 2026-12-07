@@ -100,15 +100,15 @@ export default async function ProdutoPage({ params }: ProdutoPageProps) {
             </h2>
 
             <p className="mt-4 max-w-md leading-relaxed text-cafe-suave">
-              Neste vídeo, a Camila Samara mostra a Drenagem Linfática Manual e
-              a Drenagem Linfática 360°. Veja o toque manual e como a manta
-              térmica aparece no atendimento da 360°.
+              Neste vídeo, a Camila Samara mostra a Drenagem Linfática
+              Tradicional e a Drenagem Linfática 360°. Veja o toque manual e
+              como a manta térmica aparece no atendimento da 360°.
             </p>
           </div>
 
           <VideoClinica
             src="/videos/drenagem.mp4"
-            titulo="Drenagem Linfática Manual e 360° na Clínica Camila Samara"
+            titulo="Drenagem Linfática Tradicional e 360° na Clínica Camila Samara"
             largura={464}
             altura={832}
           />

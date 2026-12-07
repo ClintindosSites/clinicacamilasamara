@@ -9,11 +9,11 @@ const links = [
   { href: "/#clinica", label: "A clínica" },
   {
     href: "/procedimentos-esteticos/drenagem-linfatica/",
-    label: "Drenagem Manual",
+    label: "Drenagem Linfática Tradicional",
   },
   {
     href: "/procedimentos-esteticos/drenagem-linfatica-360/",
-    label: "Drenagem 360°",
+    label: "Drenagem Linfática 360°",
   },
 ];
 

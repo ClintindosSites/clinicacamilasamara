@@ -1,7 +1,7 @@
 export const tratamentos = [
   {
     slug: "drenagem-linfatica",
-    nome: "Drenagem Linfática Manual",
+    nome: "Drenagem Linfática Tradicional",
     descricao:
       "Uma sessão com movimentos leves e ritmados, dedicada ao cuidado corporal e ao relaxamento.",
     duracao: "1 hora",
@@ -11,7 +11,7 @@ export const tratamentos = [
     comoFunciona:
       "A profissional realiza a drenagem com as mãos, usando movimentos suaves e ritmados. O atendimento dura uma hora e acontece em maca aquecida, com óleos essenciais.",
     inclui: [
-      "Drenagem linfática manual",
+      "Drenagem Linfática Tradicional",
       "Maca aquecida",
       "Óleos essenciais durante o atendimento",
     ],
@@ -30,7 +30,7 @@ export const tratamentos = [
     comoFunciona:
       "A sessão 360° reúne a técnica manual e etapas complementares de cuidado corporal. Em uma hora e meia de atendimento, o protocolo inclui manta térmica, chá e aplicação de cosméticos corporais.",
     inclui: [
-      "Drenagem linfática manual",
+      "Drenagem Linfática Tradicional",
       "Sessão com manta térmica",
       "Chá funcional",
       "Aplicação de cosméticos corporais",
